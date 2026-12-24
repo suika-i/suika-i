@@ -1,4 +1,3 @@
-
 「**井上すいか🍉**」と申します。
 趣味でゲーム・ツールを作って公開しています。対話型AIを使用してアイデアを形にしてもらっています。プログラミング知識はありません。お気軽に遊んでもらえたら嬉しいです。不具合のご指摘、ご感想もいただけるとなお嬉しいです。よろしくお願いいたします
 。[X：@suika_2026](https://x.com/suika_2026)
@@ -17,11 +16,16 @@
 <br>Google Takeout（データ エクスポート）からDLしたGoogleフォトを、ZIPのまま撮影日時順に閲覧できる無料ツールです。写真も動画もブラウザ内で処理し、外部には送信しません。
 <img width="100%" height="50%" alt="サムネイル" src="https://github.com/user-attachments/assets/1ed18e2c-629a-49f0-8d0e-e17bfac88f9d" />
 <img width="50%" height="50%" alt="サムネイル" src="https://github.com/user-attachments/assets/ee74a464-7efd-4799-a2f6-5eaff89372e3" />
+<img width="50%" height="50%" alt="JSON索引フォトビューア（Google Takeout対応）" src="https://github.com/user-attachments/assets/ff21dd93-1f48-4646-8eb0-4b416c97d662" />
 <br><br><br><br>
+
+
+
 
 - 04 「[JSON索引フォト リネーム（Google Takeout対応）](https://suika-i.github.io/json_rename/))」
 <br>Google Takeout（データ エクスポート）からDLしたGoogleフォトのファイル名に、撮影日時を付ける無料ツールです。元に戻す機能もあります。パソコン版Chrome・Edge専用。ご利用前にバックアップをおすすめします。
 <img width="50%" height="50%" alt="サムネイル" src="https://github.com/user-attachments/assets/50d609a6-2749-4897-b49d-c75c07f1d8ca" />
+<img width="50%" height="50%" alt="JSON索引フォト リネーム（Google Takeout対応）" src="https://github.com/user-attachments/assets/f0af0d27-4299-4a35-91e1-2eb717e7fb3d" />
 
 
 
