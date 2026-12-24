@@ -33,8 +33,6 @@
 
 
 
-
-
 <div align="right">
   <img src="https://komarev.com/ghpvc/?username=suika-i&color=brightgreen" alt="Profile Views" title="誰かは分からないけど見に来てくれた のべ人数">
 </div>
